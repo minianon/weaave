@@ -44,6 +44,15 @@ Design and run LLM-powered workflows on a visual canvas. Connect text, image, vi
 
 ## Architecture
 
+```mermaid
+flowchart LR
+  A[Visual canvas] --> B[Workflow execution]
+  B --> C[Trigger.dev tasks]
+  C --> D[Gemini / media processing]
+  B --> E[(PostgreSQL)]
+```
+
+
 | Document | Description |
 |----------|-------------|
 | [High-Level Design](docs/HLD.md) | System architecture, components, and data flow |
