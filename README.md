@@ -9,7 +9,7 @@
 
 Design and run LLM-powered workflows on a visual canvas. Connect text, image, video, and AI nodes, and Weaave executes them in the background, running independent branches in parallel.
 
-**[Live app](https://weaave.minianon.in)**
+[Live application](https://weaave.minianon.in) · [Report an issue](https://github.com/minianon/weaave/issues)
 
 ---
 
@@ -119,6 +119,10 @@ src/
 
 MIT. See [LICENSE](LICENSE).
 
----
+## About the maintainer
 
-Built by [Tushar Bhardwaj](https://minianon.in)
+I'm [Tushar Bhardwaj](https://minianon.in), known online as Mini Anon. I share developer resources, build products, and mentor developers.
+
+[Portfolio](https://minianon.in) · [LinkedIn](https://www.linkedin.com/in/minianon) · [X](https://x.com/minianondev) · [Medium](https://medium.com/@minianon)
+
+[Learning resources and mentorship](https://topmate.io/tusharbhardwaj) · [GitHub Sponsors](https://github.com/sponsors/minianon) · [Buy me a chai](https://buymeachai.ezee.li/minianon)
