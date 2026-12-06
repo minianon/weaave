@@ -9,7 +9,7 @@
 
 Design and run LLM-powered workflows on a visual canvas. Connect text, image, video, and AI nodes, and Weaave executes them in the background, running independent branches in parallel.
 
-[Live application](https://weaave.minianon.in) · [Report an issue](https://github.com/minianon/weaave/issues)
+[Live application](https://weaave.minianon.in) · [Project overview](https://minianon.in/projects/weaave) · [Report an issue](https://github.com/minianon/weaave/issues)
 
 ---
 
